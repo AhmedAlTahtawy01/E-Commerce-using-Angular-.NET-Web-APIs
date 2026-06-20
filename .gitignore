@@ -1,0 +1,40 @@
+# .NET build outputs
+**/bin/
+**/obj/
+*.user
+*.userosscache
+*.sln.docstates
+
+# Angular build outputs & packages
+**/node_modules/
+**/.angular/
+**/dist/
+**/tmp/
+**/out-of-the-box/
+
+# IDE files
+.vs/
+.vscode/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.suo
+*.user
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# System & OS Files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# SQL Server files
+*.mdf
+*.ldf
+*.ndf
+
+# Documents
+*.pdf
